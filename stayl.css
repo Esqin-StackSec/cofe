@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    /* best cofe */
+}
+.basliq{
+    width: 585px;  
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding-bottom: 150px;
+    gap: 1rem;
+}
+.basliq span {
+    display: block; 
+    font-size: 54px;
+    font-weight: bold;
+    color: #603809;
+    margin-bottom: 15px; 
+}
+.basliq p {
+    font-size: 16px;
+    color: #707070;  
+    line-height: 1.6; 
+}
+.buton{
+width: 134px; 
+    height: 48px; 
+    border-radius: 24px;
+    background-color: darkgoldenrod;
+    color:black;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 30px;
+
+
+
+}
+
+.budaq{
+ position: absolute; 
+    left: 20px;       
+    width: 45%; 
+    max-width: 300px; 
+    height: auto; 
+    display: block;
+   bottom: 0;
+}
+.budaq img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.cofe{
+width: 500px;
+height: 484px;
+top: 850px;
+left: 773px;
+opacity: 1;
+position: absolute;
+top: 0;         
+left: 620px
+
+}
+.cofe img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* emil */
+.myDiv{
+    height: 304px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;    
+    text-align: center;     
+}
+/* ilkin */
+* {
+    padding: 0;
+    margin: 0;
+
+
+}
+
+h1,
+h4,
+span {
+    color: #603809;
+}
+
+button {
+    background-color: #e9a53f6b;
+    padding: 10px;
+    width: 100px;
+    border-radius: 50px;
+    border: none;
+    color: black;
+}
+
+
+.enjoy-cofe-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.enjoy-cofe-container {
+    display: flex;
+    gap: 5rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-container {
+    display: flex;
+    gap: 1rem;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.cardBox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.3rem;
+    height: 350px;
+
+
+    background-color: #F9C06A6B;
+}
+
+
+.cardBox .img-div img {
+    height: 220px;
+    width: 240px;
+
+}
+
+
+p {
+    color: #70695d6b;
+}
+
+.headDiv {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cardBox .box-bottom {
+    display: flex;
+    padding-bottom: 30px;
+    flex-direction: column;
+    gap: 0.5rem;
+    position: relative;
+
+}
+
+.btn-1 {
+
+    position: absolute;
+    top: 81px;
+
+    right: 33px;
+}
+
+.btn-2 {
+    position: absolute;
+    top: 81px;
+
+    right: 33px;
+}
+
+.btn-3 {
+    position: absolute;
+    top: 81px;
+
+    right: 33px;
+}
+
+.btn-4 {
+    position: absolute;
+    top: 81px;
+
+    right: 33px;
+
+}
